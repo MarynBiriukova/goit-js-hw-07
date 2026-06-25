@@ -7,7 +7,6 @@ function getRandomHexColor() {
 const btn = document.querySelector(".change-color");
 const body = document.querySelector("body");
 const col = body.querySelector(".color");
-console.log(col.textContent);
 
 btn.addEventListener("click", handlerClick);
 
